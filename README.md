@@ -2,28 +2,28 @@
 
 **Cosplay 资源聚合 · 每日精选更新** — 上百个资源站会员 · 精选直发
 
-## 🔎 [一页看全 293 套 →](https://diduv5.github.io/cosv5-daily/)
+## 🔎 [一页看全 301 套 →](https://diduv5.github.io/cosv5-daily/)
 
-全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-11-29。
+全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-01。
 
-**293 套作品 · 111 位 coser · 13 部 AI 短剧**
+**301 套作品 · 115 位 coser · 13 部 AI 短剧**
 
 ---
 
 ## 🆕 最新 12 条
 
+- [虹光](https://t.me/COSV5_VIP/3913) — 年年 · 61P-766MB · 2026-12-01
+- [鸣潮 达妮娅 Denia](https://t.me/COSV5_VIP/3904) — Reng · 84P4V-850MB · 2026-12-01
+- [绝区零 琉音 Dialyn](https://t.me/COSV5_VIP/3895) — Reng · 93P3V-751MB · 2026-11-30
+- [蔚蓝档案 一之瀬_アスナ](https://t.me/COSV5_VIP/3888) — Hokunaimeko(北乃芽子) · 91P2V-467MB · 2026-11-30
+- [26-11月新作 原神 申鹤](https://t.me/COSV5_VIP/3879) — 咬一口兔娘 · 118P2V-1.98GB · 2026-11-30
+- [FGO 崔斯坦(芭万·希)](https://t.me/COSV5_VIP/3872) — 棉花花ovo · 129P13V-4.59GB · 2026-11-30
+- [天使纷扰 谷风天音](https://t.me/COSV5_VIP/3866) — 棉花花ovo · 104P8V-2.76GB · 2026-11-30
+- [龙与虎 逢坂大河](https://t.me/COSV5_VIP/3857) — 棉花花ovo · 157P12V-3.95GB · 2026-11-30
 - [鸣潮 千咲 泳装 制服](https://t.me/COSV5_VIP/3848) — 兔团子OxO · 81P-3.89GB · 2026-11-29
 - [碧蓝档案 鬼方佳代子 内衣](https://t.me/COSV5_VIP/3839) — 绿恶魔 · 44P-751MB · 2026-11-29
 - [月光猫警](https://t.me/COSV5_VIP/3834) — 氢氧化钡 · 31P3V-1.63GB · 2026-11-29
 - [鸣潮 弗洛洛](https://t.me/COSV5_VIP/3825) — 冥海水母 · 115P-986MB · 2026-11-29
-- [美脚的赐福(流萤篇)](https://t.me/COSV5_VIP/3820) — 铃木美咲 · 21P1V-1.1GB · 2026-11-29
-- [FGO 伊莉雅 舞女](https://t.me/COSV5_VIP/3811) — 冥海水母 · 85P-968MB · 2026-11-29
-- [蔚蓝档案 飞鸟马时 女警](https://t.me/COSV5_VIP/3802) — 冥海水母 · 92P-604MB · 2026-11-29
-- [中秋](https://t.me/COSV5_VIP/3796) — 蜜汁猫裘 · 75P-3GB · 2026-11-29
-- [美脚的赐福（ 流萤篇）](https://t.me/COSV5_VIP/3791) — 铃木美咲 · 21P1V-1.1GB · 2026-11-29
-- [崩坏 流萤 Firefly](https://t.me/COSV5_VIP/3786) — 铃木美咲 · 22P1V-1.77GB · 2026-11-28
-- [猫猫女仆](https://t.me/COSV5_VIP/3777) — 绿恶魔 · 38P-516MB · 2026-11-28
-- [未亡人的三穴欲望](https://t.me/COSV5_VIP/3759) — 翎梵& 璐璐 · 119P-1.92GB · 2026-11-28
 
 ---
 
