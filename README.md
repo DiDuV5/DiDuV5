@@ -2,16 +2,21 @@
 
 **Cosplay 资源聚合 · 每日精选更新** — 上百个资源站会员 · 精选直发
 
-## 🔎 [一页看全 331 套 →](https://diduv5.github.io/cosv5-daily/)
+## 🔎 [一页看全 336 套 →](https://diduv5.github.io/cosv5-daily/)
 
-全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-05。
+全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-06。
 
-**331 套作品 · 125 位 coser · 13 部 AI 短剧**
+**336 套作品 · 127 位 coser · 13 部 AI 短剧**
 
 ---
 
 ## 🆕 最新 12 条
 
+- [凪の《ドキドキ部屋1-浣熊》](https://t.me/COSV5_VIP/4208) — 清水凪 · 65P-416MB · 2026-12-06
+- [碧蓝航线 燕尾兔女郎](https://t.me/COSV5_VIP/4203) — 起床了栀子 · 49P1V-709MB · 2026-12-06
+- [哈利·波特 性转马尔福](https://t.me/COSV5_VIP/4198) — 贝贝琪becky · 56P3V-383MB · 2026-12-06
+- [生徒会长的秘密](https://t.me/COSV5_VIP/4189) — 起床了栀子 · 115P3V-541MB · 2026-12-06
+- [NIKKE 伊莱格 兔女郎](https://t.me/COSV5_VIP/4180) — 奶茶不叮milkypurin · 40P-72MB · 2026-12-06
 - [蔚蓝档案 爱丽丝 护士](https://t.me/COSV5_VIP/4171) — 奶茶不叮milkypurin · 35P-57MB · 2026-12-05
 - [NIKKE 贝伊 体操服](https://t.me/COSV5_VIP/4162) — 呙呙 · 51P-923MB · 2026-12-05
 - [三角洲 麦晓雯](https://t.me/COSV5_VIP/4153) — 羊之甘露 · 53P2V-895MB · 2026-12-05
@@ -19,11 +24,6 @@
 - [兔子小姐](https://t.me/COSV5_VIP/4135) — 是UUU小宝 · 166P4V-1.62GB · 2026-12-05
 - [出差秘书](https://t.me/COSV5_VIP/4126) — 日奈娇 · 205P6V-1.85GB · 2026-12-05
 - [巫女](https://t.me/COSV5_VIP/4120) — 蜜瓜冻冻乳 · 16P-284MB · 2026-12-04
-- [NIKKE 蕾贝儿](https://t.me/COSV5_VIP/4111) — 喵喵lock · 101P8V-1.28GB · 2026-12-04
-- [护理部 护士](https://t.me/COSV5_VIP/4102) — 蜜瓜冻冻乳 · 38P1V-585MB · 2026-12-04
-- [红丝绒旗袍](https://t.me/COSV5_VIP/4093) — Aimeili粒粒 · 55P-414MB · 2026-12-04
-- [NIKKE 灰姑娘](https://t.me/COSV5_VIP/4084) — 屿鱼Yukako · 52P-529MB · 2026-12-04
-- [蔚蓝档案 妃咲 OL](https://t.me/COSV5_VIP/4075) — bangni邦尼 · 87P-2.65GB · 2026-12-03
 
 ---
 
