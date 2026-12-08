@@ -2,16 +2,17 @@
 
 **Cosplay 资源聚合 · 每日精选更新** — 上百个资源站会员 · 精选直发
 
-## 🔎 [一页看全 338 套 →](https://diduv5.github.io/cosv5-daily/)
+## 🔎 [一页看全 339 套 →](https://diduv5.github.io/cosv5-daily/)
 
-全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-07。
+全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-08。
 
-**338 套作品 · 128 位 coser · 13 部 AI 短剧**
+**339 套作品 · 128 位 coser · 13 部 AI 短剧**
 
 ---
 
 ## 🆕 最新 12 条
 
+- [FGO 尼禄 花嫁](https://t.me/COSV5_VIP/4236) — 棉花花ovo · 101P11V-4.41GB · 2026-12-08
 - [天女兽& 妖女兽](https://t.me/COSV5_VIP/4231) — 上杉绘黎落 · 71P1V-750MB · 2026-12-07
 - [明日方舟 珊比](https://t.me/COSV5_VIP/4226) — 棉花花ovo · 185P12V-5.31GB · 2026-12-07
 - [明日方舟 阿米娅](https://t.me/COSV5_VIP/4217) — 棉花花ovo · 161P9V-5.04GB · 2026-12-07
@@ -23,7 +24,6 @@
 - [蔚蓝档案 爱丽丝 护士](https://t.me/COSV5_VIP/4171) — 奶茶不叮milkypurin · 35P-57MB · 2026-12-05
 - [NIKKE 贝伊 体操服](https://t.me/COSV5_VIP/4162) — 呙呙 · 51P-923MB · 2026-12-05
 - [三角洲 麦晓雯](https://t.me/COSV5_VIP/4153) — 羊之甘露 · 53P2V-895MB · 2026-12-05
-- [蔚蓝档案 明日奈](https://t.me/COSV5_VIP/4144) — 江玖(每天都在摆烂的玖鸽) · 85P-1.99GB · 2026-12-05
 
 ---
 
