@@ -2,16 +2,20 @@
 
 **Cosplay 资源聚合 · 每日精选更新** — 上百个资源站会员 · 精选直发
 
-## 🔎 [一页看全 341 套 →](https://diduv5.github.io/cosv5-daily/)
+## 🔎 [一页看全 345 套 →](https://diduv5.github.io/cosv5-daily/)
 
-全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-09。
+全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-11。
 
-**341 套作品 · 128 位 coser · 13 部 AI 短剧**
+**345 套作品 · 129 位 coser · 13 部 AI 短剧**
 
 ---
 
 ## 🆕 最新 12 条
 
+- [NIKKE 婴宁](https://t.me/COSV5_VIP/4283) — 冥海水母 · 70P-527MB · 2026-12-11
+- [碧蓝航线 莫加多尔 护士](https://t.me/COSV5_VIP/4274) — 桥本环爱 · 80P-729MB · 2026-12-10
+- [鸣潮 心月狐](https://t.me/COSV5_VIP/4269) — 星之迟迟 · 126P3V-2.48GB · 2026-12-10
+- [鸣潮 卡提希娅](https://t.me/COSV5_VIP/4264) — 蜜瓜冻冻乳 · 30P-390MB · 2026-12-10
 - [明日方舟 黍 [175P32V8.9GB]](https://t.me/COSV5_VIP/4254) — 白栎Shirly · 2026-12-09
 - [哈利·波特 德拉科妮娅 Malfoid](https://t.me/COSV5_VIP/4245) — 柒柒_Lust77 · 86P-635MB · 2026-12-09
 - [FGO 尼禄 花嫁](https://t.me/COSV5_VIP/4236) — 棉花花ovo · 101P11V-4.41GB · 2026-12-08
@@ -20,10 +24,6 @@
 - [明日方舟 阿米娅](https://t.me/COSV5_VIP/4217) — 棉花花ovo · 161P9V-5.04GB · 2026-12-07
 - [凪の《ドキドキ部屋1-浣熊》](https://t.me/COSV5_VIP/4208) — 清水凪 · 65P-416MB · 2026-12-06
 - [碧蓝航线 燕尾兔女郎](https://t.me/COSV5_VIP/4203) — 起床了栀子 · 49P1V-709MB · 2026-12-06
-- [哈利·波特 性转马尔福](https://t.me/COSV5_VIP/4198) — 贝贝琪becky · 56P3V-383MB · 2026-12-06
-- [生徒会长的秘密](https://t.me/COSV5_VIP/4189) — 起床了栀子 · 115P3V-541MB · 2026-12-06
-- [NIKKE 伊莱格 兔女郎](https://t.me/COSV5_VIP/4180) — 奶茶不叮milkypurin · 40P-72MB · 2026-12-06
-- [蔚蓝档案 爱丽丝 护士](https://t.me/COSV5_VIP/4171) — 奶茶不叮milkypurin · 35P-57MB · 2026-12-05
 
 ---
 
