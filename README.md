@@ -2,16 +2,19 @@
 
 **Cosplay 资源聚合 · 每日精选更新** — 上百个资源站会员 · 精选直发
 
-## 🔎 [一页看全 351 套 →](https://diduv5.github.io/cosv5-daily/)
+## 🔎 [一页看全 354 套 →](https://diduv5.github.io/cosv5-daily/)
 
-全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-13。
+全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-14。
 
-**351 套作品 · 131 位 coser · 13 部 AI 短剧**
+**354 套作品 · 133 位 coser · 13 部 AI 短剧**
 
 ---
 
 ## 🆕 最新 12 条
 
+- [女上司 OL](https://t.me/COSV5_VIP/4345) — 清妙 · 140P1V-3.52GB · 2026-12-14
+- [蔚蓝档案 龙华妃咲](https://t.me/COSV5_VIP/4336) — 栗奈 · 115P2V-820MB · 2026-12-14
+- [GTA6 曼迪 Mandy](https://t.me/COSV5_VIP/4331) — 饭堂 · 35P-591MB · 2026-12-14
 - [圣诞甜心小鹿](https://t.me/COSV5_VIP/4322) — 極限潮濕壞甜心 · 54P3V-444MB · 2026-12-12
 - [原神 莫娜 女仆](https://t.me/COSV5_VIP/4313) — 雪晴Astra · 100P4V-1.79GB · 2026-12-12
 - [鸣潮 千咲](https://t.me/COSV5_VIP/4304) — 冥海水母 · 108P-841MB · 2026-12-12
@@ -21,9 +24,6 @@
 - [NIKKE 婴宁](https://t.me/COSV5_VIP/4283) — 冥海水母 · 70P-527MB · 2026-12-11
 - [碧蓝航线 莫加多尔 护士](https://t.me/COSV5_VIP/4274) — 桥本环爱 · 80P-729MB · 2026-12-10
 - [鸣潮 心月狐](https://t.me/COSV5_VIP/4269) — 星之迟迟 · 126P3V-2.48GB · 2026-12-10
-- [鸣潮 卡提希娅](https://t.me/COSV5_VIP/4264) — 蜜瓜冻冻乳 · 30P-390MB · 2026-12-10
-- [明日方舟 黍 [175P32V8.9GB]](https://t.me/COSV5_VIP/4254) — 白栎Shirly · 2026-12-09
-- [哈利·波特 德拉科妮娅 Malfoid](https://t.me/COSV5_VIP/4245) — 柒柒_Lust77 · 86P-635MB · 2026-12-09
 
 ---
 
