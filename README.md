@@ -2,16 +2,18 @@
 
 **Cosplay 资源聚合 · 每日精选更新** — 上百个资源站会员 · 精选直发
 
-## 🔎 [一页看全 354 套 →](https://diduv5.github.io/cosv5-daily/)
+## 🔎 [一页看全 356 套 →](https://diduv5.github.io/cosv5-daily/)
 
-全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-14。
+全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-15。
 
-**354 套作品 · 133 位 coser · 13 部 AI 短剧**
+**356 套作品 · 134 位 coser · 13 部 AI 短剧**
 
 ---
 
 ## 🆕 最新 12 条
 
+- [安魂曲 黑白童谣 Lacrimosa： Piano Key Sonatina](https://t.me/COSV5_VIP/4363) — Reng · 70P3V-703MB · 2026-12-15
+- [碧蓝航线 圣路易斯 圣诞节](https://t.me/COSV5_VIP/4354) — 江玖 · 82P-2.51GB · 2026-12-15
 - [女上司 OL](https://t.me/COSV5_VIP/4345) — 清妙 · 140P1V-3.52GB · 2026-12-14
 - [蔚蓝档案 龙华妃咲](https://t.me/COSV5_VIP/4336) — 栗奈 · 115P2V-820MB · 2026-12-14
 - [GTA6 曼迪 Mandy](https://t.me/COSV5_VIP/4331) — 饭堂 · 35P-591MB · 2026-12-14
@@ -22,8 +24,6 @@
 - [蔚蓝档案 明日奈 jk](https://t.me/COSV5_VIP/4293) — 氢氧化钡 · 30P3V-1.45GB · 2026-12-11
 - [碧蓝航线 圣路易斯](https://t.me/COSV5_VIP/4288) — 比奇堡黄塞方块 · 29P3V-482MB · 2026-12-11
 - [NIKKE 婴宁](https://t.me/COSV5_VIP/4283) — 冥海水母 · 70P-527MB · 2026-12-11
-- [碧蓝航线 莫加多尔 护士](https://t.me/COSV5_VIP/4274) — 桥本环爱 · 80P-729MB · 2026-12-10
-- [鸣潮 心月狐](https://t.me/COSV5_VIP/4269) — 星之迟迟 · 126P3V-2.48GB · 2026-12-10
 
 ---
 
