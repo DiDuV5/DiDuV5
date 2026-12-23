@@ -2,16 +2,18 @@
 
 **Cosplay 资源聚合 · 每日精选更新** — 上百个资源站会员 · 精选直发
 
-## 🔎 [一页看全 390 套 →](https://diduv5.github.io/cosv5-daily/)
+## 🔎 [一页看全 392 套 →](https://diduv5.github.io/cosv5-daily/)
 
 全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-22。
 
-**390 套作品 · 141 位 coser · 13 部 AI 短剧**
+**392 套作品 · 142 位 coser · 13 部 AI 短剧**
 
 ---
 
 ## 🆕 最新 12 条
 
+- [蔚蓝档案 妃咲 僵尸](https://t.me/COSV5_VIP/4572) — 君颜圆又圆 · 88P7V-1.27GB · 2026-12-22
+- [JK 公路强制露出](https://t.me/COSV5_VIP/4567) — 璐璐 · 48P-704MB · 2026-12-22
 - [都市丽人](https://t.me/COSV5_VIP/4558) — 糖果果Candy · 92P-846MB · 2026-12-22
 - [碧蓝航线 舰长图 阿尔比恩](https://t.me/COSV5_VIP/4553) — 灌注大白菜 · 31P-410MB · 2026-12-22
 - [舰长图 病房姐姐](https://t.me/COSV5_VIP/4548) — 灌注大白菜 · 35P-530MB · 2026-12-22
@@ -22,8 +24,6 @@
 - [东方Project 博丽灵梦](https://t.me/COSV5_VIP/4519) — 棉花花ovo · 153P6V-1.84GB · 2026-12-21
 - [昔涟](https://t.me/COSV5_VIP/4516) — 粉红兔兔狸 · 29P-299MB · 2026-12-21
 - [舞娘](https://t.me/COSV5_VIP/4511) — 粉红兔兔狸 · 22P-246MB · 2026-12-21
-- [公路 JK](https://t.me/COSV5_VIP/4506) — 粉红兔兔狸 · 25P-290MB · 2026-12-21
-- [白虎娘](https://t.me/COSV5_VIP/4501) — 粉红兔兔狸 · 37P1V-932MB · 2026-12-21
 
 ---
 
