@@ -2,16 +2,17 @@
 
 **Cosplay 资源聚合 · 每日精选更新** — 上百个资源站会员 · 精选直发
 
-## 🔎 [一页看全 395 套 →](https://diduv5.github.io/cosv5-daily/)
+## 🔎 [一页看全 396 套 →](https://diduv5.github.io/cosv5-daily/)
 
-全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-25。
+全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-26。
 
-**395 套作品 · 143 位 coser · 13 部 AI 短剧**
+**396 套作品 · 144 位 coser · 13 部 AI 短剧**
 
 ---
 
 ## 🆕 最新 12 条
 
+- [竖纹OL](https://t.me/COSV5_VIP/4597) — 影子喵ghost · 52P7V-2.57GB · 2026-12-26
 - [我推的孩子 星野爱](https://t.me/COSV5_VIP/4592) — 九言 · 72P6V-1.04GB · 2026-12-25
 - [圣诞礼物原皮](https://t.me/COSV5_VIP/4583) — 九言 · 75P4V-1.29GB · 2026-12-25
 - [棕色尘埃 帕莱特 圣诞小彩灯](https://t.me/COSV5_VIP/4578) — 饭堂 · 36P-1.78GB · 2026-12-24
@@ -23,7 +24,6 @@
 - [古风女仆](https://t.me/COSV5_VIP/4543) — 蘑菇头 · 23P-189MB · 2026-12-21
 - [奶牛](https://t.me/COSV5_VIP/4538) — Aimeili粒粒 · 63P-470MB · 2026-12-21
 - [蔚蓝档案 妃咲 小僵尸](https://t.me/COSV5_VIP/4532) — 开心么么 · 129P5V-1.92GB · 2026-12-21
-- [初音未来](https://t.me/COSV5_VIP/4525) — 棉花花ovo · 50P2V-1.25GB · 2026-12-21
 
 ---
 
