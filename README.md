@@ -2,16 +2,19 @@
 
 **Cosplay 资源聚合 · 每日精选更新** — 上百个资源站会员 · 精选直发
 
-## 🔎 [一页看全 397 套 →](https://diduv5.github.io/cosv5-daily/)
+## 🔎 [一页看全 400 套 →](https://diduv5.github.io/cosv5-daily/)
 
-全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-27。
+全部条目平铺在一页，可按 coser / 月份筛选，点条目直达 Telegram 原帖。更新于 2026-12-29。
 
-**397 套作品 · 144 位 coser · 13 部 AI 短剧**
+**400 套作品 · 144 位 coser · 13 部 AI 短剧**
 
 ---
 
 ## 🆕 最新 12 条
 
+- [蔚蓝档案 普拉娜](https://t.me/COSV5_VIP/4618) — 白栎Shirly · 168P32V-7GB · 2026-12-29
+- [小猫猫](https://t.me/COSV5_VIP/4613) — 叫兽 · 11P-134MB · 2026-12-28
+- [兔叽 黄豆粉](https://t.me/COSV5_VIP/4607) — 叫兽 · 34P1V-3.66GB · 2026-12-28
 - [海岸孤灯](https://t.me/COSV5_VIP/4602) — 叫兽 · 51P-0.97GB · 2026-12-27
 - [竖纹OL](https://t.me/COSV5_VIP/4597) — 影子喵ghost · 52P7V-2.57GB · 2026-12-26
 - [我推的孩子 星野爱](https://t.me/COSV5_VIP/4592) — 九言 · 72P6V-1.04GB · 2026-12-25
@@ -21,9 +24,6 @@
 - [JK 公路强制露出](https://t.me/COSV5_VIP/4567) — 璐璐 · 48P-704MB · 2026-12-22
 - [都市丽人](https://t.me/COSV5_VIP/4558) — 糖果果Candy · 92P-846MB · 2026-12-22
 - [碧蓝航线 舰长图 阿尔比恩](https://t.me/COSV5_VIP/4553) — 灌注大白菜 · 31P-410MB · 2026-12-22
-- [舰长图 病房姐姐](https://t.me/COSV5_VIP/4548) — 灌注大白菜 · 35P-530MB · 2026-12-22
-- [古风女仆](https://t.me/COSV5_VIP/4543) — 蘑菇头 · 23P-189MB · 2026-12-21
-- [奶牛](https://t.me/COSV5_VIP/4538) — Aimeili粒粒 · 63P-470MB · 2026-12-21
 
 ---
 
